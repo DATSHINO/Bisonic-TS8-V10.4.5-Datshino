@@ -1,0 +1,28 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+Copyright (c) 2026 Datshino (CN=Datshino, OU=Datshino, O=Datshino, L=VN, C=VN)
+
+Bisonic TS8 Custom Firmware & Cockpit Suite ("Datshino Mod")
+
+1. EXCLUSIVE OWNERSHIP
+   All custom applications, UI designs, firmware modifications, encrypted source
+   archives, and compiled binaries in this repository are the exclusive
+   proprietary property of Datshino.
+
+2. STRICT RESTRICTIONS
+   This is NOT open-source software. Unless explicitly authorized in writing by
+   the copyright holder (Datshino), NO person or entity is permitted to:
+   - Decrypt, reverse engineer, decompile, disassemble, or extract source code
+     from any encrypted archive (.enc) or compiled package (.apk);
+   - Modify, patch, repackage, re-sign, or create derivative works from this
+     firmware or its companion applications;
+   - Redistribute, mirror, or sell modified or unmodified copies commercially.
+
+3. AUTHENTICITY & DIGITAL SIGNATURE
+   Every official release is cryptographically signed using the author's private
+   RSA-4096 key (CN=Datshino, SHA-256 Certificate Fingerprint:
+   3c3a5a7a607e021e13624a5e2e5eb5d7a3e64b6eac4c023c8fa635fd517984af).
+   Only Datshino holds the decryption credentials and signing key required to
+   open, modify, and publish authorized updates.
+
+4. DISCLAIMER
+   Provided "AS IS" without warranty of any kind.

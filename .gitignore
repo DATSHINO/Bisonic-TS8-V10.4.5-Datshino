@@ -1,0 +1,15 @@
+# STRICT PROPRIETARY PROTECTION — NEVER COMMIT PLAIN SOURCE CODE OR PRIVATE KEYS!
+apps/
+private/
+*.jks
+*.keystore
+*.key
+*.pem
+*.java
+**/build/
+**/*.apk.idsig
+
+# Large USB ROM images (>100MB GitHub limit) & offline map tile cache
+releases/**/USB/
+releases/**/DatshinoMaps/
+*.img

@@ -1,0 +1,45 @@
+====================================================================
+  FIRMWARE BISONIC TS8 - V10.4.5_TW2-X (DATSHINO R7 - 6 APPS + MAP)
+====================================================================
+
+1. CAP NHAT LON TRONG DATSHINO R7:
+- VONG TOC DO 4 MAU CANH BAO AN TOAN (Launcher v5.2.0):
+  + 0  - 24 km/h : MAU TRANG       (Dang dung / Toc do thap)
+  + 25 - 60 km/h : MAU XANH LA     (An toan / Noi do em ai)
+  + 61 - 95 km/h : MAU XANH DUONG  (Duong truong / Cao toc on dinh)
+  + 96+     km/h : MAU DO          (Canh bao nguy hiem + nhip sang nhe)
+  + Sua loi chu "GPS San sang - MAX" cham vien cung duoi + loc nhieu GPS
+    de so km/h chinh xac va muot hon.
+
+- MOD & NANG CAP UNG DUNG VIDEO HOAN TOAN MOI (Bisonic Video v1.0.0):
+  + Phat phan cung HD/FullHD muot tren SC9832A (Vua khung / Day man / 16:9).
+  + Tu quet video trong ca Bo nho trong & USB/SDCard (MP4/MKV/AVI/MOV/TS...).
+  + HUD tu an sau 4 giay, nut lon 48-66dp, vuot trai chinh Do sang, vuot phai
+    chinh Am luong, cham dup tua -10s/+10s, Khoa cham man hinh, tu nho vi tri
+    xem do cho tung video, mo truc tiep khi bam video trong File Explorer.
+
+- SUA TOAN BO LIEN KET CAI DAT CHUAN XAC (Bisonic Settings v1.4.0):
+  + Nut "Cap nhat phan mem (System Update)" gio mo thang man hinh "Car settings"
+    goc cua Android (chua Steering wheel, Navi, Sleep, MCU update, System update).
+  + Tach rieng Car settings goc & Cai dat xe DoFun, tach Ngon ngu & Ban phim,
+    them phim tat Hoc phim vo lang, App dan duong (Navi), Logo khoi dong,
+    Hieu chinh cam ung (Touch) va Cai dat nha may (Factory).
+
+- TOI UU TOAN BO 6 UNG DUNG (Muot, Chinh xac, Nut lon 46-58dp, targetSdk=22):
+  + Launcher v5.2.0 (Map RGB_565 giam 50% RAM), Bluetooth v1.2.1, Settings v1.4.0,
+    Music v1.3.0, File Explorer v1.3.0, Video v1.0.0.
+  + Kem san goi Ban do Viet Nam Offline (DatshinoMaps/: 2,372 o PNG, 29.68 MB)
+    nhap tu USB chi 1 cham "Nhap Map USB".
+
+2. HUONG DAN NAP FIRMWARE & THEM BAN DO OFFLINE LEN XE:
+- Buoc 1: Format USB (8GB - 32GB) dinh dang FAT32.
+- Buoc 2: Chep vao THU MUC GOC cua USB:
+    1) 3 tep trong thu muc USB/:
+       - 71cc15dc-3eed-11e8-ab81-df8b0cfc9c58       (11,894,816 B)
+       - 72bcb672-3eed-11e8-9400-2be03dc87d31.0    (419,430,400 B)
+       - 72bcb672-3eed-11e8-9400-2be03dc87d31.1    (419,008,516 B)
+    2) Ca thu muc DatshinoMaps/ (chua tiles/6..14) vao cung thu muc goc USB.
+- Buoc 3: No may xe -> cam USB -> Cai dat xe -> System Update (KHONG chon MCU
+  update) -> cho 5-10 phut den khi khoi dong xong vao man hinh chinh.
+- Buoc 4: Van giu USB dang cam -> bam 1 cham nut xanh "Nhap Map USB" o goc
+  duoi-trai ban do -> cho chep xong 2372/2372 -> rut USB dung Offline mai mai!
